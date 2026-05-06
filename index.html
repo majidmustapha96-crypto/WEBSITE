@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>عيد ميلاد سعيد 🎂</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1">
+  <div class="hearts" id="heartsContainer"></div>
+  <h1>Welcome 🌸</h1>
+  <button class="btn" onclick="goToPage2()">اضغط هنا 🎀</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2">
+  <div class="stars" id="starsContainer"></div>
+  <div id="hbMsg">Happy Birthday 🎂✨</div>
+  <div class="cake-wrap">
+    <div class="candles-row" id="candlesRow"></div>
+    <div class="cake-top"><div class="frosting"></div></div>
+    <div class="cake-mid">
+      <div class="dots">
+        <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        <div class="dot"></div><div class="dot"></div>
+      </div>
+    </div>
+    <div class="cake-bottom"></div>
+    <div class="plate"></div>
+  </div>
+  <button class="btn" id="blowBtn" onclick="blowCandles()">اضغط لإطفاء الشموع 🕯️</button>
+  <button class="btn" id="msgBtn" onclick="goToPage3()">هناك رسالة لكِ 💌</button>
+</div>
+
+<!-- CSS Cat holding flowers -->
+<div id="catScene">
+  <div id="csscat">
+    <!-- Left arm + rose -->
+    <div class="cat-arm left-arm">
+      <div class="rose-wrap left-rose">
+        <div class="rose-head">🌹</div>
+        <div class="rose-stem"></div>
+      </div>
+    </div>
+    <!-- Body -->
+    <div class="cat-body">
+      <!-- Head -->
+      <div class="cat-head">
+        <div class="cat-ear left-ear"></div>
+        <div class="cat-ear right-ear"></div>
+        <div class="cat-inner-ear left-inner"></div>
+        <div class="cat-inner-ear right-inner"></div>
+        <div class="cat-face">
+          <div class="cat-eye left-eye"></div>
+          <div class="cat-eye right-eye"></div>
+          <div class="cat-nose"></div>
+          <div class="cat-mouth"></div>
+          <div class="whisker w1"></div>
+          <div class="whisker w2"></div>
+          <div class="whisker w3"></div>
+          <div class="whisker w4"></div>
+        </div>
+      </div>
+      <!-- Torso -->
+      <div class="cat-torso">
+        <div class="cat-belly"></div>
+      </div>
+      <!-- Legs -->
+      <div class="cat-legs">
+        <div class="cat-leg"></div>
+        <div class="cat-leg"></div>
+      </div>
+    </div>
+    <!-- Right arm + rose -->
+    <div class="cat-arm right-arm">
+      <div class="rose-wrap right-rose">
+        <div class="rose-head">🌹</div>
+        <div class="rose-stem"></div>
+      </div>
+    </div>
+    <!-- Tail -->
+    <div class="cat-tail"></div>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3">
+  <div id="bgFlowers"></div>
+  <div id="msgBox">
+    <div id="msgTitle">✨ رسالة خاصة لكِ ✨</div>
+    <div id="msgText"><span id="typingCursor"></span></div>
+  </div>
+  <button class="btn" id="backBtn" onclick="goBack()">🔙 عودة</button>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
